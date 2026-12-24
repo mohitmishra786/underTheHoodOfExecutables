@@ -43,7 +43,7 @@ jobs:
           name: page
           path: src/Appendix-Distribution-Differences
       - name: Open a pull request when the page has changed
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
           BRANCH: update-distribution-differences
@@ -57,9 +57,19 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch --create "$BRANCH"
           git commit --message "Update the differences between distributions"
-          git push --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "$BRANCH"
+          url=https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git
+          # Replace the branch of an earlier run, but not somebody's own commits.
+          previous=$(git ls-remote "$url" "refs/heads/$BRANCH" | cut -f1)
+          if [ -n "$previous" ]; then
+            git fetch --quiet --depth 1 "$url" "$previous"
+            if [ "$(git log -1 --format=%an "$previous")" != "github-actions[bot]" ]; then
+              echo "::error::$BRANCH has commits by somebody else. Merge or close its pull request first."
+              exit 1
+            fi
+          fi
+          git push --force-with-lease="$BRANCH:$previous" "$url" "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
-            gh pr create --head "$BRANCH" --base "$GITHUB_REF_NAME" \
+            gh pr create --head "$BRANCH" --base main \
               --title "Update the differences between distributions" \
               --body "The monthly run built the book's samples again, and the page has changed. The diff shows which distribution behaves differently now."
           fi
