@@ -51,3 +51,7 @@
 
 * [**Chapter 14: Conclusion: A Deeper Understanding**](https://github.com/mohitmishra786/underTheHoodOfExecutables/tree/main/src/Ch-14-Final-Chapter)
   * [Level Up Your C](https://github.com/mohitmishra786/underTheHoodOfExecutables/blob/main/src/Ch-14-Final-Chapter/Level-Up-Your-C.md)
+
+**Appendix**
+
+* [What Differs Between Distributions](https://github.com/mohitmishra786/underTheHoodOfExecutables/blob/main/src/Appendix-Distribution-Differences/What-Differs-Between-Distributions.md)
