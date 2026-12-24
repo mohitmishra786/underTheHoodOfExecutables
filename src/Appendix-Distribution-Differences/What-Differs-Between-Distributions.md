@@ -38,7 +38,7 @@ These tables show what differs when the book's own samples are compiled with pla
 - **Branch protection.** The linker marks a program for IBT and SHSTK (x86) or BTI and PAC (Arm) only when the compiler and the C library's startup files all support it.
 - **Sizes.** Sizes follow from the compiler version, its default options and the startup files.
 
-What the distributions say about their compiler's defaults: [ubuntu-24.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [ubuntu-26.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [debian-stable](https://wiki.debian.org/Hardening), [fedora](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc), [alpine](https://github.com/alpinelinux/aports/blob/master/main/gcc/APKBUILD), [opensuse-leap](https://software.opensuse.org/package/gcc-PIE), [arch](https://wiki.archlinux.org/title/Arch_package_guidelines/Security).
+The distributions on compiler options: [ubuntu-24.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [ubuntu-26.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [debian-stable](https://wiki.debian.org/Hardening), [fedora](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc), [alpine](https://github.com/alpinelinux/aports/blob/master/main/gcc/APKBUILD), [opensuse-leap](https://software.opensuse.org/package/gcc-PIE), [arch](https://wiki.archlinux.org/title/Arch_package_guidelines/Security).
 
 ## `example.c` from chapter 2
 
@@ -70,7 +70,7 @@ What the distributions say about their compiler's defaults: [ubuntu-24.04](https
 - **Branch protection.** The linker marks a program for IBT and SHSTK (x86) or BTI and PAC (Arm) only when the compiler and the C library's startup files all support it.
 - **Sizes.** Sizes follow from the compiler version, its default options and the startup files.
 
-What the distributions say about their compiler's defaults: [ubuntu-24.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [ubuntu-26.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [debian-stable](https://wiki.debian.org/Hardening), [fedora](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc), [alpine](https://github.com/alpinelinux/aports/blob/master/main/gcc/APKBUILD), [opensuse-leap](https://software.opensuse.org/package/gcc-PIE), [arch](https://wiki.archlinux.org/title/Arch_package_guidelines/Security).
+The distributions on compiler options: [ubuntu-24.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [ubuntu-26.04](https://documentation.ubuntu.com/security/security-features/process-memory/compiler-flags/), [debian-stable](https://wiki.debian.org/Hardening), [fedora](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc), [alpine](https://github.com/alpinelinux/aports/blob/master/main/gcc/APKBUILD), [opensuse-leap](https://software.opensuse.org/package/gcc-PIE), [arch](https://wiki.archlinux.org/title/Arch_package_guidelines/Security).
 
 ## Try it yourself
 
